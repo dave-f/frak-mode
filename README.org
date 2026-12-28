@@ -6,6 +6,26 @@ Frak Mode is an analogue indicator of your position in the buffer. Trogg's
 yoyo should go from left to right in your mode-line, as you move your
 point from 0% to 100%.
 
+** Installation
+
+On Emacs 29 or later, install it straight from GitHub:
+
+#+BEGIN_SRC elisp
+(package-vc-install "https://github.com/dave-f/frak-mode")
+(frak-mode 1)
+#+END_SRC
+
+Or clone the repository and load it from there:
+
+#+BEGIN_SRC elisp
+(add-to-list 'load-path "/path/to/frak-mode")
+(require 'frak-mode)
+(frak-mode 1)
+#+END_SRC
+
+The length of the bar can be changed with =M-x customize-option RET
+frak-bar-length=.
+
 ** Credits
 
 Forked and most of the code taken from [[https://github.com/TeMPOraL/nyan-mode][nyan cat mode]]

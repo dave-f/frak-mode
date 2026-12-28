@@ -1,5 +1,5 @@
 /* XPM */
-static char * C:\HomeDev\frak_mode\img\string_xpm[] = {
+static char *string_xpm[] = {
 "8 16 3 1",
 " 	c None",
 ".	c #003366",

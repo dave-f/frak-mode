@@ -1,5 +1,5 @@
 /* XPM */
-static char * C:\HomeDev\frak_mode\img\trogg_xpm[] = {
+static char *trogg_xpm[] = {
 "12 16 6 1",
 " 	c None",
 ".	c #003366",
