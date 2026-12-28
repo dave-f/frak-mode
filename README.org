@@ -26,6 +26,15 @@ Or clone the repository and load it from there:
 The length of the bar can be changed with =M-x customize-option RET
 frak-bar-length=.
 
+** doom-modeline
+
+doom-modeline doesn't show =mode-line-position=, so add the bar to
+=mode-line-misc-info= as well:
+
+#+BEGIN_SRC elisp
+(add-to-list 'mode-line-misc-info '(frak-mode (:eval (frak-create))))
+#+END_SRC
+
 ** Credits
 
 Forked and most of the code taken from [[https://github.com/TeMPOraL/nyan-mode][nyan cat mode]]
